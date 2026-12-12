@@ -30,12 +30,20 @@ p{margin:0 0 12px}
 @media (max-width:680px){.sheet{margin:0 0 30px;border-radius:0}}
 .sheet::before{content:"";position:absolute;top:0;bottom:0;left:26px;width:2px;background:rgba(214,40,40,.35)}
 .tape{position:absolute;top:-12px;left:50%;width:110px;height:26px;margin-left:-55px;background:rgba(255,207,51,.7);transform:rotate(-3deg)}
-section{padding:26px 0}
-.sun{position:absolute;right:10px;top:8px;width:74px}
-.kick{display:inline-block;font-family:var(--hand);font-size:22px;background:var(--blu);color:#fff;padding:2px 16px;border-radius:30px 8px 28px 8px/8px 28px 8px 30px;transform:rotate(-2deg);margin-bottom:14px}
+section{padding:18px 0}
+.sun{position:absolute;right:10px;top:8px;width:64px}
+.kick{display:inline-block;font-family:var(--hand);font-size:21px;background:var(--blu);color:#fff;padding:2px 14px;border-radius:30px 8px 28px 8px/8px 28px 8px 30px;transform:rotate(-2deg);margin-bottom:10px}
 .mk{background:linear-gradient(transparent 12%,var(--yel) 12% 92%,transparent 92%);padding:0 6px;border-radius:6px}
 .sq{text-decoration:underline wavy var(--pnk) 3px;text-underline-offset:6px}
-.lead{margin-top:16px}
+.lead{margin-top:10px;font-size:17px}
+.vsl-wrap{position:relative;width:100%;max-width:290px;margin:14px auto 16px;background:#fff;border:3px solid var(--ink);border-radius:16px 8px 16px 8px;padding:7px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-.6deg)}
+.vsl-wrap::before{content:"";position:absolute;top:-10px;left:50%;width:68px;height:18px;margin-left:-34px;background:rgba(255,207,51,.78);border-left:1px dashed rgba(42,42,64,.25);border-right:1px dashed rgba(42,42,64,.25);transform:rotate(-2deg);pointer-events:none;z-index:2}
+.vsl-box{position:relative;width:100%;aspect-ratio:9/16;background:#121214;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
+.vsl-box video{width:100%;height:100%;display:block;object-fit:cover}
+.vsl-cap{margin:6px 0 0;font-family:var(--hand);font-size:20px;line-height:1.1;text-align:center;color:var(--ink)}
+.steps-inline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;padding-top:12px;border-top:2px dashed rgba(42,42,64,.2);text-align:center;font-size:13.5px;line-height:1.25}
+.steps-inline div{background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 6px}
+.steps-inline b{display:block;font-family:var(--hand);font-size:22px;line-height:1;margin-bottom:2px}
 .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:12px 0}
 .price strong{font-family:var(--hand);font-weight:400;font-size:62px;line-height:1;color:var(--grn);-webkit-text-stroke:1.5px var(--ink)}
 .price span{font-size:15px}
@@ -214,64 +222,56 @@ footer{font-size:13px;text-align:center;padding-top:10px;opacity:.8}
 <div class="tape"></div>
 <svg class="sun" viewBox="0 0 80 80" aria-hidden="true"><g stroke="#2a2a40" stroke-width="3" stroke-linecap="round"><circle cx="40" cy="40" r="15" fill="#ffcf33"/><path d="M40 8v10M40 62v10M8 40h10M62 40h10M17 17l7 7M56 56l7 7M63 17l-7 7M24 56l-7 7" fill="none"/></g><path d="M34 44q6 6 12 0" stroke="#2a2a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="35" cy="37" r="1.8" fill="#2a2a40"/><circle cx="45" cy="37" r="1.8" fill="#2a2a40"/></svg>
 
-<section style="padding-top:8px">
+<section style="padding-top:6px">
   <span class="kick">Turno da Tarde · PDF imprimível</span>
   <h1>Seu filho <span class="sq">ocupado</span>, você trabalhando <span class="mk">em paz</span></h1>
-  <p class="lead">20 dias úteis de missões para crianças de 4 a 9 anos, com 3 missões por dia usando o que você já tem em casa.</p>
-  <div class="price"><strong>R$ 5,90</strong><span>pagamento único · menos de R$ 0,30 por dia</span></div>
-  <p class="cta-kicker">
-    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4c0 9 5 12 13 12m0 0-4-4m4 4-4 4" fill="none" stroke="#2a2a40" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <span>Comece já na próxima tarde:</span>
-  </p>
+  <p class="lead">20 dias úteis de missões (4 a 9 anos): 3 missões por dia usando o que você já tem em casa.</p>
+
+  <div class="vsl-wrap">
+    <div class="vsl-box">
+      <video controls playsinline preload="metadata" src="/assets/aistudio/missoes-de-ferias-vsl-30s-1080x1920_7626782e.mp4#t=0.1" aria-label="Vídeo explicativo Missões de Férias em 30 segundos"></video>
+    </div>
+    <p class="vsl-cap">Assista em 30 seg (ative o som)</p>
+  </div>
+
+  <div class="price" style="justify-content:center"><strong>R$ 5,90</strong><span>pagamento único · 45 páginas A4</span></div>
   <a class="btn" href="#oferta">
     <span class="btn-copy">
       <span class="btn-main">Quero ocupar meu filho hoje</span>
-      <span class="btn-sub">45 páginas A4 por R$ 5,90 · Entrega imediata</span>
+      <span class="btn-sub">Receba na hora no e-mail e WhatsApp · R$ 5,90</span>
     </span>
     <span class="btn-ico" aria-hidden="true">
       <svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#2a2a40" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </span>
   </a>
-  <p class="cta-trust"><span>Pix ou cartão</span><span>·</span><span>E-mail e WhatsApp na hora</span><span>·</span><span>7 dias de garantia</span></p>
+  <p class="cta-trust"><span>Pix ou cartão</span><span>·</span><span>4 a 9 anos</span><span>·</span><span>7 dias de garantia</span></p>
 </section>
 
 <section>
-  <h2>Toda tarde a mesma pergunta…</h2>
-  <div class="bub">“Mãe, o que eu faço agora?”</div>
-  <div class="note"><p style="margin:0">Você abre o notebook para fechar uma tarefa e, cinco minutos depois, começa a ronda pela sala. Sem roteiro pronto, a tarde vira negociação. Com o Turno da Tarde, a criança já sabe o que fazer: <b>abre o mapa, cumpre as 3 missões e carimba o dia.</b></p></div>
+  <h2>Tudo que vem por R$ 5,90 🎒</h2>
+  <div class="note" style="transform:none">
+    <ul class="ck" style="margin-bottom:0">
+      <li><div><b>20 dias úteis (3 missões/dia)</b> — 45 páginas A4 para imprimir em P&amp;B com material de casa.</div></li>
+      <li><div><b>Guia do adulto + Bônus viagem/casa da avó + Certificado</b>.</div></li>
+      <li><div><b>Mapa dos 20 dias</b> para a criança cumprir as missões e carimbar.</div></li>
+    </ul>
+    <div class="steps-inline">
+      <div><b>1.</b>Recebe na hora</div>
+      <div><b>2.</b>Imprime em P&amp;B</div>
+      <div><b>3.</b>Criança se ocupa</div>
+    </div>
+  </div>
 </section>
 
 <section>
-  <h2>O que vem no kit 🎒</h2>
-  <ul class="ck">
-    <li><div><b>20 dias úteis, 3 missões por dia</b><br>Cobre as semanas de trabalho das férias.</div></li>
-    <li><div><b>45 páginas A4</b><br>Imprimem bem em preto e branco. A criança pode colorir.</div></li>
-    <li><div><b>Material de casa</b><br>Nada para comprar antes de começar.</div></li>
-    <li><div><b>Guia do adulto</b><br>Mostra como aplicar cada dia sem perder tempo.</div></li>
-    <li><div><b>Mapa dos 20 dias</b><br>A criança vê o quanto já avançou.</div></li>
-    <li><div><b>Bônus viagem e casa da avó</b><br>Para quando a rotina muda de endereço.</div></li>
-    <li><div><b>Certificado</b><br>Para entregar no último dia e comemorar.</div></li>
-  </ul>
-</section>
-
-<section>
-  <h2>Qual é a idade? 👧🧒</h2>
-  <div class="ages"><div class="age"><b>4 a 6</b>anos<br>missões curtas e simples</div><div class="age"><b>7 a 9</b>anos<br>desafios um pouco maiores</div></div>
+  <h2>Duas faixas no mesmo arquivo 👧🧒</h2>
+  <div class="ages"><div class="age"><b>4 a 6</b>anos<br>missões visuais e simples</div><div class="age"><b>7 a 9</b>anos<br>desafios criativos e lógica</div></div>
 </section>
 
 <section>
   <h2>Toque e carimbe o mapa! ⭐</h2>
   <div class="map" id="map"></div>
   <p class="cnt"><span id="done">0</span> de 20 casinhas carimbadas</p>
-</section>
-
-<section>
-  <h2>É só fazer assim</h2>
-  <ol class="steps">
-    <li><span><b>Compre e receba na hora</b> por e-mail ou WhatsApp.</span></li>
-    <li><span><b>Imprima</b> as folhas do dia ou o kit inteiro.</span></li>
-    <li><span><b>A criança cumpre as 3 missões</b> e carimba o mapa. Você trabalha.</span></li>
-  </ol>
 </section>
 
 <section class="tst" id="tst" aria-labelledby="titulo-depoimentos">
@@ -326,12 +326,10 @@ footer{font-size:13px;text-align:center;padding-top:10px;opacity:.8}
 </section>
 
 <section>
-  <h2>Perguntas dos pais</h2>
-  <details><summary>Como eu recebo?</summary><p>Logo após o pagamento, o acesso chega por e-mail ou WhatsApp.</p></details>
-  <details><summary>Preciso de impressora colorida?</summary><p>Não. As 45 páginas imprimem bem em preto e branco.</p></details>
-  <details><summary>Preciso comprar material?</summary><p>Não. As missões usam o que você já tem em casa.</p></details>
-  <details><summary>Serve para quais idades?</summary><p>Para crianças de 4 a 6 anos e de 7 a 9 anos.</p></details>
-  <details><summary>Funciona sem internet?</summary><p>Sim. Depois de baixar o PDF, é só imprimir e usar.</p></details>
+  <h2>Dúvidas rápidas</h2>
+  <details><summary>Como recebo e precisa de impressora colorida?</summary><p>Chega na hora por e-mail e WhatsApp. As 45 páginas A4 imprimem perfeitamente em preto e branco.</p></details>
+  <details><summary>Preciso comprar algum material?</summary><p>Não. Tudo usa itens de casa (lápis, papel, fita, potes) e funciona sem internet depois de baixar.</p></details>
+  <details><summary>Serve para quais idades?</summary><p>Para crianças de 4 a 6 anos e de 7 a 9 anos (as duas trilhas já vão no PDF).</p></details>
 </section>
 
 <footer>Produto digital em PDF, sem item físico. As atividades não substituem a supervisão de um adulto responsável.</footer>
