@@ -1,0 +1,6 @@
+{
+  "name": "Missões de Férias — 20 dias de atividades imprimíveis",
+  "description": "20 dias úteis de missões imprimíveis para crianças de 4 a 9 anos: uma folha por dia, 3 missões, material de casa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
